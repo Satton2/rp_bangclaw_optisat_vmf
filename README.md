@@ -24,7 +24,7 @@ Additional VMF descritption | Дополнительное описание VMF
   - don't use `-notjunc`
   - compile VRAD with: `-final -StaticPropLighting`
   - pack your content into BSP
-    - sounds and scripts may not pack automatically, so you may need to pack them manually
+    - sounds, scripts and fixed models may not pack automatically, so you may need to pack them manually
 - If you don't understand how current optimization works / are going to change the map drastically, remove Hints, Areaportals, Occluders, AND Visclusters.
   - you may remove them only on parts of the map where your changes are significant
   - removing them will cause some optimization loss, but optimized limits and prop distance optimization will still be there
@@ -36,6 +36,9 @@ Additional VMF descritption | Дополнительное описание VMF
   - you can modify it or place it somewhere else
 - You may need to make your own Nav Mesh
 - You may delete all AI nodes if you don't need them.
+
+Fixed models by @Stakhowsky
+Original map by @PettZon: https://steamcommunity.com/sharedfiles/filedetails/?id=111863064
  
 (RU)
 
@@ -46,7 +49,7 @@ Additional VMF descritption | Дополнительное описание VMF
   - не используйте `-notjunc`
   - компилируйте VRAD с параметрами: `-final -StaticPropLighting`
   - упакуйте свой контент в BSP
-    - звуки и скрипты могут не упаковываться автоматически, поэтому вам может потребоваться упаковать их вручную
+    - звуки, скрипты и исправленные модели могут не упаковываться автоматически, поэтому вам может потребоваться упаковать их вручную
 - Если вы не понимаете, как работает текущая оптимизация, или собираетесь внести существенные изменения в карту, удалите Hints, Areaportals, Occluders И Visclusters. 
   - их можно удалить только на тех участках карты, где изменения будут значительными
   - их удаление приведёт к некоторой потере в оптимизации, но оптимизированные лимиты и оптимизация расстояния видимости объектов сохранятся
@@ -58,3 +61,6 @@ Additional VMF descritption | Дополнительное описание VMF
   - вы можете изменить его или разместить в другом месте
 - Вам может потребоваться создать собственную навигационную сетку
 - Вы можете удалить все навигационные узлы, если они не требуются.
+
+Исправленные модели от @Stakhowsky
+Оригинальная карта от @PettZon: https://steamcommunity.com/sharedfiles/filedetails/?id=111863064 
