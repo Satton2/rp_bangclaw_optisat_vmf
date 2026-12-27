@@ -38,6 +38,7 @@ Additional VMF descritption | Дополнительное описание VMF
 - You may delete all AI nodes if you don't need them.
 
 Fixed models by @Stakhowsky
+
 Original map by @PettZon: https://steamcommunity.com/sharedfiles/filedetails/?id=111863064
  
 (RU)
@@ -63,4 +64,5 @@ Original map by @PettZon: https://steamcommunity.com/sharedfiles/filedetails/?id
 - Вы можете удалить все навигационные узлы, если они не требуются.
 
 Исправленные модели от @Stakhowsky
+
 Оригинальная карта от @PettZon: https://steamcommunity.com/sharedfiles/filedetails/?id=111863064 
